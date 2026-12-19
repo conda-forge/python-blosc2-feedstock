@@ -1,5 +1,5 @@
 c_blosc2:
-- '3.9'
+- '3.10'
 c_stdlib:
 - vs
 channel_sources:
