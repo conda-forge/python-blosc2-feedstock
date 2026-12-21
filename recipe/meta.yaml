@@ -1,4 +1,4 @@
-{% set version = "4.17.0" %}
+{% set version = "4.18.0" %}
 
 package:
   name: python-blosc2
@@ -6,10 +6,10 @@ package:
 
 source:
   url: https://github.com/Blosc/python-blosc2/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 56dd90d06c10368c4bc9bc58066411055f4d0dccf2742868490ac7252b1b95c2
+  sha256: 72ca17ce099b7cc89417a1e412c0dcc3b95c9b46ce4ebef3755040bd4b6d4636
 
 build:
-  number: 2
+  number: 0
   skip: true  # [py<311]
   script_env:
     - USE_SYSTEM_BLOSC2=1
