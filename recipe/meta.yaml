@@ -34,7 +34,7 @@ requirements:
     - numpy                               # [build_platform != target_platform]
     - make                                # [unix]
     - ninja
-    - pkg-config
+    - pkgconf
   host:
     - c-blosc2
     - cython
