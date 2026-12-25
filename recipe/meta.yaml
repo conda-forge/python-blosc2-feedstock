@@ -18,7 +18,7 @@ build:
     - set CXX=clang-cl                     # [win]
     - set CMAKE_GENERATOR_TOOLSET=ClangCL  # [win]
     - export CMAKE_ARGS="${CMAKE_ARGS} -DCMAKE_POLICY_DEFAULT_CMP0190=NEW -DCMAKE_CROSSCOMPILING_EMULATOR=env"  # [build_platform != target_platform]
-    - {{ PYTHON }} -m pip install . -vv
+    - {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
   build:
@@ -43,6 +43,9 @@ requirements:
     - python-build
     - pip
     - scikit-build-core
+    - msgpack-python
+    - ndindex
+    - threadpoolctl
   run:
     - python
     - msgpack-python
